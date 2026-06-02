@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulir Pemesanan SkyPhantom</title>
+</head>
+<body style="font-family: Arial, sans-serif; margin: 15px; background-color: #ffffff;">
+
+    <h2>Formulir Pemesanan Unit Drone</h2>
+    <hr>
+    <br>
+
+    <form action="#" method="POST">
+        <table width="100%" cellpadding="8" cellspacing="0" border="0">
+            
+            <tr valign="top">
+                <td width="25%"><b>1. Produk Yang Dibeli</b></td>
+                <td>: 
+                    <table border="1" cellpadding="8" cellspacing="0" bgcolor="#fafafa" bordercolor="#cccccc" width="50%">
+                        <tr>
+                            <td>
+                                <input type="radio" name="produk" id="phantom" required> 
+                                <label for="phantom"><b>Phantom X-1 Pro</b> - Rp 8.500.000</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="radio" name="produk" id="skyevo"> 
+                                <label for="skyevo"><b>SkyEvo Nano</b> - Rp 4.200.000</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="radio" name="produk" id="falcon"> 
+                                <label for="falcon"><b>Falcon FPV Racing</b> - Rp 12.500.000</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="radio" name="produk" id="spyder"> 
+                                <label for="spyder"><b>Spyder Mini</b> - Rp 1.500.000</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="radio" name="produk" id="maverick"> 
+                                <label for="maverick"><b>Maverick Pro 3</b> - Rp 24.500.000</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="radio" name="produk" id="aerovista"> 
+                                <label for="aerovista"><b>AeroVista Air</b> - Rp 6.800.000</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="radio" name="produk" id="cinewhoop"> 
+                                <label for="cinewhoop"><b>CineWhoop X</b> - Rp 5.900.000</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="radio" name="produk" id="skyguardian"> 
+                                <label for="skyguardian"><b>SkyGuardian Agri</b> - Rp 45.000.000</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input type="radio" name="produk" id="shadowhawk"> 
+                                <label for="shadowhawk"><b>ShadowHawk Stealth</b> - Rp 18.200.000</label>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>2. Nama Lengkap Pembeli</b></td>
+                <td>: <input type="text" size="40" required placeholder="Masukkan nama lengkap Anda"></td>
+            </tr>
+            <tr>
+                <td valign="top"><b>3. Alamat Pengiriman Cargo</b></td>
+                <td>: <textarea cols="42" rows="4" required placeholder="Masukkan alamat lengkap rumah / lokasi pengiriman"></textarea></td>
+            </tr>
+            <tr>
+                <td><b>4. Metode Pembayaran</b></td>
+                <td>: 
+                    <input type="radio" name="bayar" id="b1" required> <label for="b1">Transfer Bank</label> &nbsp;
+                    <input type="radio" name="bayar" id="b2"> <label for="b2">E-Wallet</label> &nbsp;
+                    <input type="radio" name="bayar" id="b3"> <label for="b3">COD (Bayar di Tempat)</label>
+                </td>
+            </tr>
+            
+            <tr>
+                <td></td>
+                <td>
+                    <br>
+                    <input type="submit" value="Proses Pesanan Sekarang" style="background-color: blue; color: white; padding: 10px 20px; border: none; font-weight: bold; cursor: pointer;">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <script>
+        // Membaca teks parameter '?produk=...' dari URL halaman saat ini
+        const urlParams = new URLSearchParams(window.location.search);
+        const produkTerpilih = urlParams.get('produk');
+        
+        // Jika parameter ditemukan, cari radio button yang ID-nya cocok lalu centang (check) otomatis
+        if (produkTerpilih) {
+            const radioTarget = document.getElementById(produkTerpilih);
+            if (radioTarget) {
+                radioTarget.checked = true;
+            }
+        }
+    </script>
+
+</body>
+</html>
